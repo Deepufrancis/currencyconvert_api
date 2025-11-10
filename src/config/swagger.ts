@@ -11,7 +11,7 @@ const options = {
     },
     servers: [
       {
-        url: "http://localhost:3000", // change if deployed
+        url: "https://currencyconvert-api.onrender.com", // change if deployed
       },
     ],
   },
